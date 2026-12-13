@@ -1,0 +1,2 @@
+# LEETCODE_SQL_2026
+SQL practice
